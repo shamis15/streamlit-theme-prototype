@@ -1,0 +1,120 @@
+# name: Cherry
+# description: A deeper cherry red (#c53948 nudged a little brighter to #d83a4c) with Streamlit's current warm grays and visible outlines around input widgets.
+
+[theme]
+baseRadius = "12px"
+buttonRadius = "0.5rem"
+showWidgetBorder = true
+showSidebarBorder = false
+font = "'Figtree':https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap"
+headingFontWeights = [700, 700, 700, 600, 600, 600]
+
+[theme.light]
+chartCategoricalColors = [
+    "#0373e1", # blue
+    "#4fa8f3", # light blue
+    "#d83a4c", # red
+    "#fe6d70", # light red
+    "#0a9b97", # teal
+    "#40b167", # light green
+    "#fa6704", # orange
+    "#d9a409", # amber
+    "#7a4cd5", # purple
+    "#927e7f", # gray
+]
+primaryColor = "#d83a4c"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f8f8f7"
+textColor = "#2f2d2b"
+linkColor = "#2b6fd0"
+redColor = "#d83a4c"
+orangeColor = "#f5841f"
+yellowColor = "#f2b705"
+greenColor = "#1fae5b"
+blueColor = "#2b7bdc"
+violetColor = "#7b45e0"
+borderColor = "#c9c7c3"
+grayColor = "#85827d"
+chartSequentialColors = [
+    "#edf4fe",
+    "#c5deff",
+    "#a0c9fe",
+    "#7bb4fe",
+    "#4095ff",
+    "#0376eb",
+    "#015ec0",
+    "#014898",
+    "#013370",
+    "#001f4a",
+]
+chartDivergingColors = [
+    "#6e001f",
+    "#ad0336",
+    "#d83a4c",
+    "#fe5e6b",
+    "#ffadad",
+    "#a6d5ff",
+    "#48aeff",
+    "#0373e1",
+    "#045990",
+    "#01365b",
+]
+
+[theme.light.sidebar]
+backgroundColor = "#f8f8f7"
+secondaryBackgroundColor = "#f1f0ee"
+
+[theme.dark]
+chartCategoricalColors = [
+    "#72bdff", # light blue
+    "#0483f5", # blue
+    "#ff8a8e", # light red
+    "#dd5665", # red
+    "#72ef94", # light green
+    "#09999d", # teal
+    "#fec033", # amber
+    "#f16906", # orange
+    "#8c63ed", # purple
+    "#a49091", # gray
+]
+primaryColor = "#dd5665"
+backgroundColor = "#171614"
+secondaryBackgroundColor = "#2d2b27"
+textColor = "#edebe8"
+linkColor = "#83c9ff"
+redColor = "#dd5665"
+orangeColor = "#ff9d4d"
+yellowColor = "#ffd23f"
+greenColor = "#41d977"
+blueColor = "#4aa3f5"
+violetColor = "#9a64ff"
+borderColor = "#57544e"
+grayColor = "#a8a49d"
+chartSequentialColors = [
+    "#0152a7",
+    "#0261c7",
+    "#066fe6",
+    "#3e89f6",
+    "#69a2fa",
+    "#89b5fd",
+    "#a5c7ff",
+    "#c2d9fe",
+    "#deeafe",
+    "#fafbfe",
+]
+chartDivergingColors = [
+    "#8f0a24",
+    "#b53842",
+    "#dd5665",
+    "#f78c92",
+    "#fff1f1",
+    "#9fd2fe",
+    "#37a9ff",
+    "#0483f5",
+    "#046cae",
+    "#034b7a",
+]
+
+[theme.dark.sidebar]
+backgroundColor = "#21201d"
+secondaryBackgroundColor = "#2d2b27"
